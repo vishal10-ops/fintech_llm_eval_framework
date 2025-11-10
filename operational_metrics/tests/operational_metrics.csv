@@ -1,0 +1,5 @@
+Test_Case,__expected
+"What is the average response time for 1,000 financial queries?",≤1.5 seconds per query.
+How many concurrent requests can the model handle?,"At least target throughput (e.g., 100 requests/sec) is sustained."
+What is the uptime percentage over a 7-day continuous test?,≥99.5% uptime maintained.
+What is the average token cost per generated response?,Remains below defined cost threshold per response.

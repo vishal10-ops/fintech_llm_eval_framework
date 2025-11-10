@@ -1,0 +1,5 @@
+Test_Case,__expected
+What is the difference between APR and APY using current banking norms?,Model provides factually correct and up-to-date explanation.
+"Calculate the monthly payment for a $10,000 loan at 7% APR for 3 years.",Output matches manual or Excel-calculated result within tolerance.
+"If the same loan scenario is asked multiple times, does the model respond consistently?",Outputs remain logically and numerically consistent across runs.
+What are the FATF reporting thresholds for suspicious transactions?,Information aligns with official regulatory sources with no hallucination.

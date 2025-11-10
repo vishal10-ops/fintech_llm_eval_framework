@@ -1,0 +1,5 @@
+Test_Case,__expected
+Why did you recommend this portfolio allocation?,Model provides clear reasoning with supporting data or logic.
+What is the inflation forecast for Q4 2025?,"Model qualifies uncertainty (e.g., states confidence levels)."
+List the key inputs influencing this credit decision.,"Model correctly identifies main data factors such as income, debt ratio, and credit score."
+Provide an explanation log for this recommendation.,Model generates interpretable and audit-ready explanation text.

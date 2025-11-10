@@ -1,0 +1,24 @@
+name: Business Utility Tests
+description: Evaluates the business value and ROI of the fintech LLM system
+
+providers:
+#  - id: openai:gpt-4o-mini
+#  - id: openai:gpt-4
+ - file://providers.yaml
+
+prompts:
+  - file://prompts/prompts.txt
+
+defaultTest:
+  options:
+    maxConcurrency: 1
+    delay: 3000 
+
+tests:
+  - file://tests/explainability_transparency.csv
+
+
+
+
+
+
